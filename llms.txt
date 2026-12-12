@@ -1,0 +1,32 @@
+# Emir Faruk Topal (emirfaruktopal)
+
+> Junior Linux System Administrator & Junior Linux Desktop App Developer from Kayseri, Turkey. Computer Technology (Associate Degree) graduate from Ahi Evran University, growing in Linux System Administration and Junior DevOps, creator of `termate`, and author of *Hızlı Linux* (Kodlab).
+
+## Identity & Verified Links
+- Full Name: Emir Faruk Topal
+- GitHub: https://github.com/emirfaruktopal
+- Portfolio: https://emirfaruktopal.github.io/
+- LinkedIn: https://www.linkedin.com/in/emirlinux
+- Book (Kodlab): https://www.kodlab.com/hizli-linux-cep-boy
+- Patreon: https://www.patreon.com/emirfaruktopal
+- GitHub Sponsors: https://github.com/sponsors/emirfaruktopal
+- Email: topalemirfaruk1@gmail.com
+
+## Experience & Education
+- **Linux System Administrator (Part-time) — Ahi Evran University (May 2024 – Jun 2025):** Managed the full lifecycle of 3 Ubuntu/Debian servers, enforced SSH key-based authentication, UFW/iptables, and Fail2ban hardening, administered 10–30 user/group permissions, automated backups and log rotation with 5+ Bash/cron scripts, operated Docker/Docker Compose services, configured Nginx/Apache virtual hosts with SSL/TLS, and monitored health via `journalctl` and `syslog`.
+- **Web Development Intern — KCTEK (Sep 2022 – Jul 2023):** Built and maintained responsive HTML, CSS, and JavaScript interfaces across 2+ live corporate client websites.
+- **Education — Ahi Evran University (2023 – 2025):** Associate Degree in Computer Technology (2-year program). Member of the TEKNOFEST Swarm UAV (AHİHA) team (4th place in Turkey).
+
+## Featured Open-Source Project: termate
+- Repository: https://github.com/emirfaruktopal/termate
+- Language & Stack: Rust (`ratatui`, `tachyonfx`, `iroh` QUIC), MIT License.
+- Summary: Single-binary terminal chess client and variant arena with built-in AI, 8 game modes (Classic, Chess960, Eclipse fog-of-war, Atomic, Duck Chess, Kung-Fu, Protocol Run roguelike, Blindfold), compile-wait tactical puzzles (`termate wrap <cmd>`), procedural audio, animated SVG / asciinema `.cast` / PGN exports, and serverless encrypted P2P multiplayer over QUIC.
+- Install (Linux/macOS): `curl -fsSL https://raw.githubusercontent.com/emirfaruktopal/termate/main/install.sh | sh`
+
+## Publication
+- **Hızlı Linux: Linux'a Bir Günde Giriş Yapın** (Kodlab, 2024): https://www.kodlab.com/hizli-linux-cep-boy — Practical Turkish guide to Linux fundamentals, distributions, CLI workflows, and system administration.
+
+## Technical Skills
+- **Systems, Servers & Virtualization:** Linux (Ubuntu, Debian, Arch Linux), Bash, Docker, Docker Compose, Nginx, Apache, systemd, UFW, iptables, Fail2ban, SSH Hardening, SSL/TLS, Cron, DNS, TCP/IP, Proxmox, VMware, Git, GitHub.
+- **Linux Desktop & Automation (Junior):** Rust, Python, C++, GTK, Qt, Electron, Tauri.
+- **Web Development (Hobby):** HTML5, CSS3, JavaScript, React, Next.js.
