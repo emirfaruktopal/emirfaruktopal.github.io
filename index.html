@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Emir Faruk Topal — Junior Linux System Administrator &amp; Rust Desktop Developer</title>
-  <meta name="description" content="Emir Faruk Topal (emirfaruktopal) — Junior Linux System Administrator, Junior Linux Desktop App Developer, author of Hızlı Linux (Kodlab), and creator of termate in Rust." />
+  <meta name="description" content="Emir Faruk Topal (emirfaruktopal) — Junior Linux System Administrator, Junior Linux Desktop App Developer, author of Hızlı Linux (Kodlab), and creator of whirl, termate, and syskit." />
   <meta name="author" content="Emir Faruk Topal" />
   <meta name="robots" content="index, follow" />
   <meta name="google-site-verification" content="8-P_SQzbWnaOWSf9w8y5V-t15bln_ojI_5-ZqwBwwcw" />
@@ -17,14 +17,14 @@
 
   <meta property="og:type" content="profile" />
   <meta property="og:title" content="Emir Faruk Topal — Junior Linux System Administrator &amp; Rust Developer" />
-  <meta property="og:description" content="Open-source Linux systems administration, server hardening, Rust terminal tools (termate), and author of Hızlı Linux (Kodlab)." />
+  <meta property="og:description" content="Open-source Linux systems administration, server hardening, Linux tools (whirl, termate, syskit), and author of Hızlı Linux (Kodlab)." />
   <meta property="og:url" content="https://emirfaruktopal.github.io/" />
   <meta property="og:site_name" content="Emir Faruk Topal" />
   <meta property="og:image" content="https://avatars.githubusercontent.com/u/367860496?v=4" />
 
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Emir Faruk Topal — Junior Linux System Administrator" />
-  <meta name="twitter:description" content="Junior Linux System Administrator &amp; Junior Linux Desktop App Developer from Kayseri, Turkey. Creator of termate and author of Hızlı Linux." />
+  <meta name="twitter:description" content="Junior Linux System Administrator &amp; Junior Linux Desktop App Developer from Kayseri, Turkey. Creator of whirl, termate, and syskit, and author of Hızlı Linux." />
   <meta name="twitter:image" content="https://avatars.githubusercontent.com/u/367860496?v=4" />
 
   <script type="application/ld+json">
@@ -91,6 +91,36 @@
           "https://www.patreon.com/emirfaruktopal",
           "https://www.kodlab.com/hizli-linux-cep-boy"
         ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://github.com/emirfaruktopal/whirl#software",
+        "name": "whirl",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Linux",
+        "description": "A radial file converter and action wheel for Linux desktops. Converts between 40+ image, audio, video, PDF, document and archive formats from any file manager, runs locally, and works on Wayland and X11.",
+        "url": "https://whirlweb.vercel.app/",
+        "codeRepository": "https://github.com/emirfaruktopal/whirl",
+        "license": "https://opensource.org/licenses/MIT",
+        "programmingLanguage": "Python",
+        "author": {
+          "@id": "https://emirfaruktopal.github.io/#person"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://github.com/emirfaruktopal/syskit#software",
+        "name": "syskit",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Linux",
+        "description": "A system administration toolkit and terminal dashboard for Linux servers. Covers disk, network, services, logs, apt updates and a security audit in one command, with JSON output for scripts. Read-only by default.",
+        "url": "https://github.com/emirfaruktopal/syskit",
+        "codeRepository": "https://github.com/emirfaruktopal/syskit",
+        "license": "https://opensource.org/licenses/MIT",
+        "programmingLanguage": "Rust",
+        "author": {
+          "@id": "https://emirfaruktopal.github.io/#person"
+        }
       },
       {
         "@type": "SoftwareApplication",
@@ -292,6 +322,7 @@
       </p>
       <div class="cta-row">
         <a class="cta-primary" href="https://github.com/emirfaruktopal">View GitHub Profile → github.com/emirfaruktopal</a>
+        <a class="cta-secondary" href="https://github.com/emirfaruktopal/whirl">Explore whirl on GitHub</a>
         <a class="cta-secondary" href="https://github.com/emirfaruktopal/termate">Explore termate on GitHub</a>
       </div>
       <div class="badges">
@@ -316,6 +347,23 @@
         </div>
       </section>
 
+      <section id="whirl">
+        <h2>$ ls -la ~/projects/whirl</h2>
+        <article class="card">
+          <h3><a href="https://github.com/emirfaruktopal/whirl">whirl — Radial File Converter for Linux</a></h3>
+          <p>
+            <code>whirl</code> opens a wheel of formats, tools and actions for the files you select in any Linux file manager. It is written in Python with <code>PySide6</code>, works on Wayland and X11, and is released under the MIT License.
+          </p>
+          <ul>
+            <li><strong>40+ Formats:</strong> Images, audio, video, PDF, documents, slides, spreadsheets, subtitles, and archives.</li>
+            <li><strong>Local Only:</strong> Uses ImageMagick, FFmpeg, LibreOffice, Pandoc, and Poppler on your computer; no file is uploaded.</li>
+            <li><strong>Desktops:</strong> KDE Plasma 6, GNOME, XFCE, Cinnamon, MATE, Sway, Hyprland, COSMIC, and others.</li>
+            <li><strong>Packages:</strong> Arch, Debian/Ubuntu, Fedora, and openSUSE packages on the <a href="https://github.com/emirfaruktopal/whirl/releases/latest">releases page</a>.</li>
+          </ul>
+          <p><a href="https://whirlweb.vercel.app/">whirl website and demo</a></p>
+        </article>
+      </section>
+
       <section id="termate">
         <h2>$ ls -la ~/projects/termate</h2>
         <article class="card">
@@ -333,11 +381,32 @@
         </article>
       </section>
 
+      <section id="syskit">
+        <h2>$ ls -la ~/projects/syskit</h2>
+        <article class="card">
+          <h3><a href="https://github.com/emirfaruktopal/syskit">syskit — Linux Server Toolkit &amp; Terminal Dashboard</a></h3>
+          <p>
+            <code>syskit</code> brings the checks usually spread across <code>df</code>, <code>ip</code>, <code>ss</code>, <code>systemctl</code>, <code>journalctl</code>, and <code>apt</code> under one command. It is written in Rust, read-only by default, and released under the MIT License.
+          </p>
+          <ul>
+            <li><strong>Modules:</strong> System, disk, network, services, logs, maintenance, and a security audit.</li>
+            <li><strong>For Scripts:</strong> Every command can print JSON with <code>--json</code>.</li>
+            <li><strong>Packages:</strong> <code>.deb</code> for Debian 12+ and Ubuntu 22.04+ (<code>amd64</code>) on the <a href="https://github.com/emirfaruktopal/syskit/releases/latest">releases page</a>.</li>
+          </ul>
+        </article>
+      </section>
+
       <section id="faq">
         <h2>$ cat faq.md</h2>
         <div class="card">
           <h3>Who is Emir Faruk Topal?</h3>
           <p>Emir Faruk Topal (<code>@emirfaruktopal</code> on GitHub, <code>emirlinux</code> on LinkedIn) is a Junior Linux System Administrator, Junior Linux Desktop App Developer, and Computer Technology associate degree graduate based in Kayseri, Turkey.</p>
+
+          <h3>What is whirl?</h3>
+          <p><code>whirl</code> is an open-source radial file converter for Linux created by Emir Faruk Topal. Select files in a file manager, tap Shift, Ctrl, or Alt, and pick a format, tool, or action from a wheel. Everything runs locally.</p>
+
+          <h3>What is syskit?</h3>
+          <p><code>syskit</code> is an open-source Linux server toolkit and terminal dashboard created by Emir Faruk Topal in Rust, covering disk, network, services, logs, updates, and a security audit.</p>
 
           <h3>What is termate?</h3>
           <p><code>termate</code> is an open-source Rust terminal chess client and variant arena created by Emir Faruk Topal featuring built-in alpha-beta AI, 8 chess variants, compile-wait puzzles, and encrypted P2P multiplayer over QUIC.</p>

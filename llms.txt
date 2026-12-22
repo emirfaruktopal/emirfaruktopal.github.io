@@ -1,6 +1,6 @@
 # Emir Faruk Topal (emirfaruktopal)
 
-> Junior Linux System Administrator & Junior Linux Desktop App Developer from Kayseri, Turkey. Computer Technology (Associate Degree) graduate from Ahi Evran University, growing in Linux System Administration and Junior DevOps, creator of `termate`, and author of *Hızlı Linux* (Kodlab).
+> Junior Linux System Administrator & Junior Linux Desktop App Developer from Kayseri, Turkey. Computer Technology (Associate Degree) graduate from Ahi Evran University, growing in Linux System Administration and Junior DevOps, creator of `whirl`, `termate`, and `syskit`, and author of *Hızlı Linux* (Kodlab).
 
 ## Identity & Verified Links
 - Full Name: Emir Faruk Topal
@@ -17,11 +17,24 @@
 - **Web Development Intern — KCTEK (Sep 2022 – Jul 2023):** Built and maintained responsive HTML, CSS, and JavaScript interfaces across 2+ live corporate client websites.
 - **Education — Ahi Evran University (2023 – 2025):** Associate Degree in Computer Technology (2-year program). Member of the TEKNOFEST Swarm UAV (AHİHA) team (4th place in Turkey).
 
-## Featured Open-Source Project: termate
+## Open-Source Project: whirl
+- Repository: https://github.com/emirfaruktopal/whirl
+- Website: https://whirlweb.vercel.app/
+- Language & Stack: Python (`PySide6`), MIT License.
+- Summary: Radial file converter and action wheel for Linux desktops. Select files in any file manager, tap Shift, Ctrl, or Alt, and pick a format, tool, or action. Converts between 40+ image, audio, video, PDF, document, and archive formats locally with ImageMagick, FFmpeg, LibreOffice, Pandoc, and Poppler. Works on Wayland and X11, including KDE Plasma 6, GNOME, XFCE, Sway, and Hyprland.
+- Install: Arch, Debian/Ubuntu, Fedora, and openSUSE packages at https://github.com/emirfaruktopal/whirl/releases/latest
+
+## Open-Source Project: termate
 - Repository: https://github.com/emirfaruktopal/termate
 - Language & Stack: Rust (`ratatui`, `tachyonfx`, `iroh` QUIC), MIT License.
 - Summary: Single-binary terminal chess client and variant arena with built-in AI, 8 game modes (Classic, Chess960, Eclipse fog-of-war, Atomic, Duck Chess, Kung-Fu, Protocol Run roguelike, Blindfold), compile-wait tactical puzzles (`termate wrap <cmd>`), procedural audio, animated SVG / asciinema `.cast` / PGN exports, and serverless encrypted P2P multiplayer over QUIC.
 - Install (Linux/macOS): `curl -fsSL https://raw.githubusercontent.com/emirfaruktopal/termate/main/install.sh | sh`
+
+## Open-Source Project: syskit
+- Repository: https://github.com/emirfaruktopal/syskit
+- Language & Stack: Rust (`ratatui`), MIT License.
+- Summary: System administration toolkit and terminal dashboard for Linux servers. Covers system, disk, network, services, logs, apt updates, and a security audit in one command, with JSON output for scripts. Read-only by default.
+- Install: `.deb` for Debian 12+ and Ubuntu 22.04+ (amd64) at https://github.com/emirfaruktopal/syskit/releases/latest
 
 ## Publication
 - **Hızlı Linux: Linux'a Bir Günde Giriş Yapın** (Kodlab, 2024): https://www.kodlab.com/hizli-linux-cep-boy — Practical Turkish guide to Linux fundamentals, distributions, CLI workflows, and system administration.
