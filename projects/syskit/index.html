@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Check a Linux server from one command — syskit for Debian and Ubuntu</title>
+  <meta name="description" content="syskit is a free Rust command-line tool for Debian and Ubuntu servers. Check disk space, open ports, failed services, logs, updates and SSH security, with a live dashboard and JSON output." />
+  <meta name="author" content="Emir Faruk Topal" />
+  <link rel="canonical" href="https://emirfaruktopal.github.io/projects/syskit/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Check a Linux server from one command — syskit for Debian and Ubuntu" />
+  <meta property="og:description" content="syskit is a free Rust command-line tool for Debian and Ubuntu servers. Check disk space, open ports, failed services, logs, updates and SSH security, with a live dashboard and JSON output." />
+  <meta property="og:url" content="https://emirfaruktopal.github.io/projects/syskit/" />
+  <meta property="og:image" content="https://raw.githubusercontent.com/emirfaruktopal/syskit/master/assets/syskit-banner-2160x720.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Check a Linux server from one command",
+  "description": "syskit is a free Rust command-line tool for Debian and Ubuntu servers. Check disk space, open ports, failed services, logs, updates and SSH security, with a live dashboard and JSON output.",
+  "url": "https://emirfaruktopal.github.io/projects/syskit/",
+  "inLanguage": "en",
+  "datePublished": "2026-12-22",
+  "image": "https://raw.githubusercontent.com/emirfaruktopal/syskit/master/assets/syskit-banner-2160x720.png",
+  "about": {
+    "@type": "SoftwareApplication",
+    "@id": "https://github.com/emirfaruktopal/syskit#software",
+    "name": "syskit",
+    "url": "https://github.com/emirfaruktopal/syskit"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://emirfaruktopal.github.io/#person",
+    "name": "Emir Faruk Topal",
+    "url": "https://emirfaruktopal.github.io/"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="prompt"><a href="/">emir@linux:~$</a> man syskit</div>
+      <h1>Check a Linux server from one command</h1>
+      <p class="subtitle">syskit replaces a round of df, ss, systemctl, journalctl and apt with one read-only-by-default tool.</p>
+      <div class="cta-row">
+        <a class="cta-primary" href="https://github.com/emirfaruktopal/syskit">syskit on GitHub</a>
+        <a class="cta-secondary" href="https://github.com/emirfaruktopal/syskit/releases/latest">Download</a>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>What can I check?</h2>
+        <div class="card">
+          <pre>syskit                      # live terminal dashboard
+syskit disk usage           # free space per filesystem
+syskit network ports        # listening TCP and UDP ports
+syskit services failed      # failed systemd services
+syskit logs errors          # errors since the last boot
+syskit maintenance check    # updates and pending reboot
+sudo syskit security audit  # SSH, firewall and account checks</pre>
+        </div>
+      </section>
+
+      <section>
+        <h2>What does the security audit look at?</h2>
+        <div class="card">
+          <ul>
+            <li>SSH root login, password login and empty passwords, from <code>sshd -T</code>.</li>
+            <li>ufw configuration and fail2ban state.</li>
+            <li>Extra accounts with UID 0, empty passwords, and members of <code>sudo</code> and <code>admin</code>.</li>
+            <li>Permissions of <code>/etc/shadow</code>, <code>/etc/passwd</code> and <code>/etc/group</code>.</li>
+          </ul>
+          <p>It reports only; it changes nothing. Checks that need root are marked as skipped without it.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>How do I use it in scripts?</h2>
+        <div class="card">
+          <p>Add <code>--json</code> to any command. Sizes are in bytes and times in UTC.</p>
+          <pre>syskit --json services failed</pre>
+        </div>
+      </section>
+
+      <section>
+        <h2>How do I install it?</h2>
+        <div class="card">
+          <p>Packages support Debian 12+ and Ubuntu 22.04+ on <code>amd64</code>. Download the <code>.deb</code> and <code>SHA256SUMS</code> from the <a href="https://github.com/emirfaruktopal/syskit/releases/latest">latest release</a>, then run in that folder:</p>
+          <pre>sha256sum -c SHA256SUMS
+sudo apt install ./syskit_*_amd64.deb</pre>
+        </div>
+      </section>
+
+      <section>
+        <h2>Can it change my server?</h2>
+        <div class="card">
+          <p>Only when you ask. It can start, stop or restart a service and terminate a process, with a confirmation first. <code>--yes</code> skips the question for service commands. It never runs <code>apt update</code>.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>By <a href="/">Emir Faruk Topal</a> · MIT License</span>
+      <span><a href="/projects/whirl/">whirl</a> · <a href="/projects/termate/">termate</a></span>
+    </footer>
+  </div>
+</body>
+</html>

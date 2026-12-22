@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Play chess in the terminal — termate for Linux, macOS and Windows</title>
+  <meta name="description" content="termate is a free terminal chess game in Rust with built-in AI, Stockfish support, Chess960, Duck Chess, Atomic, fog of war, puzzles and peer-to-peer multiplayer." />
+  <meta name="author" content="Emir Faruk Topal" />
+  <link rel="canonical" href="https://emirfaruktopal.github.io/projects/termate/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Play chess in the terminal — termate for Linux, macOS and Windows" />
+  <meta property="og:description" content="termate is a free terminal chess game in Rust with built-in AI, Stockfish support, Chess960, Duck Chess, Atomic, fog of war, puzzles and peer-to-peer multiplayer." />
+  <meta property="og:url" content="https://emirfaruktopal.github.io/projects/termate/" />
+  <meta property="og:image" content="https://raw.githubusercontent.com/emirfaruktopal/termate/main/assets/termate-banner-2171x724.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Play chess in the terminal",
+  "description": "termate is a free terminal chess game in Rust with built-in AI, Stockfish support, Chess960, Duck Chess, Atomic, fog of war, puzzles and peer-to-peer multiplayer.",
+  "url": "https://emirfaruktopal.github.io/projects/termate/",
+  "inLanguage": "en",
+  "datePublished": "2026-12-22",
+  "image": "https://raw.githubusercontent.com/emirfaruktopal/termate/main/assets/termate-banner-2171x724.png",
+  "about": {
+    "@type": "SoftwareApplication",
+    "@id": "https://github.com/emirfaruktopal/termate#software",
+    "name": "termate",
+    "url": "https://github.com/emirfaruktopal/termate"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://emirfaruktopal.github.io/#person",
+    "name": "Emir Faruk Topal",
+    "url": "https://emirfaruktopal.github.io/"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="prompt"><a href="/">emir@linux:~$</a> man termate</div>
+      <h1>Play chess in the terminal</h1>
+      <p class="subtitle">termate is a single-binary chess client with 8 game modes, built-in AI and peer-to-peer multiplayer.</p>
+      <div class="cta-row">
+        <a class="cta-primary" href="https://github.com/emirfaruktopal/termate">termate on GitHub</a>
+        <a class="cta-secondary" href="https://github.com/emirfaruktopal/termate/releases/latest">Download</a>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>How do I install it?</h2>
+        <div class="card">
+          <p>On Linux and macOS:</p>
+          <pre>curl -fsSL https://raw.githubusercontent.com/emirfaruktopal/termate/main/install.sh | sh</pre>
+          <p>On Windows, in PowerShell:</p>
+          <pre>irm https://raw.githubusercontent.com/emirfaruktopal/termate/main/install.ps1 | iex</pre>
+          <p>Then run <code>termate</code>. No Rust toolchain or chess engine is needed.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Which chess variants can I play?</h2>
+        <div class="card">
+          <ul>
+            <li><strong>Classic and Chess960:</strong> full rules with an evaluation bar and opening names.</li>
+            <li><strong>Duck Chess:</strong> after each move, place a duck that blocks a square.</li>
+            <li><strong>Atomic:</strong> captures explode and remove nearby pieces.</li>
+            <li><strong>Eclipse:</strong> fog of war; you see only the squares your pieces see.</li>
+            <li><strong>Kung-Fu:</strong> real-time chess without turns.</li>
+            <li><strong>Protocol Run:</strong> a five-wave roguelike with rule modifiers.</li>
+            <li><strong>Blindfold:</strong> the pieces disappear after ply 4.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>How do I play against a friend?</h2>
+        <div class="card">
+          <p>One player hosts and shares the ticket; the other joins with it. The connection is encrypted and peer-to-peer over QUIC, with no account.</p>
+          <pre>termate host --mode duck
+termate join &lt;ticket&gt;
+termate watch &lt;ticket&gt;    # spectate</pre>
+        </div>
+      </section>
+
+      <section>
+        <h2>Can I play while my code compiles?</h2>
+        <div class="card">
+          <p>Yes. <code>termate wrap</code> runs a command in the background and gives you tactical puzzles until it finishes:</p>
+          <pre>termate wrap cargo build</pre>
+        </div>
+      </section>
+
+      <section>
+        <h2>Does it work with Stockfish?</h2>
+        <div class="card">
+          <p>Yes. The built-in AI needs nothing extra. If Stockfish is on your <code>PATH</code>, start with <code>termate --engine stockfish</code>.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>By <a href="/">Emir Faruk Topal</a> · MIT License</span>
+      <span><a href="/projects/whirl/">whirl</a> · <a href="/projects/syskit/">syskit</a></span>
+    </footer>
+  </div>
+</body>
+</html>

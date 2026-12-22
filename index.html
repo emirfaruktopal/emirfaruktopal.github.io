@@ -155,159 +155,7 @@
   }
   </script>
 
-  <style>
-    :root {
-      --bg: #0d1117;
-      --surface: #161b22;
-      --border: #30363d;
-      --text: #e6edf3;
-      --muted: #8b949e;
-      --accent: #3fb950;
-      --amber: #e3b341;
-      --link: #58a6ff;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-    }
-    .container {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 2.5rem 1.25rem 4rem;
-    }
-    header {
-      border: 1px solid var(--border);
-      background: var(--surface);
-      border-radius: 10px;
-      padding: 1.75rem;
-      margin-bottom: 1.75rem;
-    }
-    .prompt {
-      color: var(--accent);
-      font-size: 0.9rem;
-      margin-bottom: 0.5rem;
-    }
-    h1 {
-      margin: 0 0 0.5rem;
-      font-size: 1.9rem;
-      color: #ffffff;
-    }
-    h2 {
-      margin: 2rem 0 0.75rem;
-      font-size: 1.25rem;
-      color: var(--accent);
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 0.35rem;
-    }
-    h3 {
-      margin: 0 0 0.4rem;
-      font-size: 1.05rem;
-      color: var(--amber);
-    }
-    p { margin: 0.5rem 0 1rem; }
-    a {
-      color: var(--link);
-      text-decoration: none;
-    }
-    a:hover { text-decoration: underline; }
-    .subtitle {
-      color: var(--muted);
-      font-size: 1rem;
-      margin-bottom: 1rem;
-    }
-    .cta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      margin: 1rem 0 0.85rem;
-    }
-    .cta-primary {
-      display: inline-block;
-      background: #196c2e;
-      color: #ffffff;
-      font-weight: 700;
-      padding: 0.6rem 1.05rem;
-      border-radius: 7px;
-      border: 1px solid #2ea043;
-      font-size: 0.92rem;
-    }
-    .cta-primary:hover {
-      background: #145a25;
-      text-decoration: none;
-    }
-    .cta-secondary {
-      display: inline-block;
-      background: var(--bg);
-      color: var(--accent);
-      font-weight: 600;
-      padding: 0.6rem 1.05rem;
-      border-radius: 7px;
-      border: 1px solid var(--accent);
-      font-size: 0.92rem;
-    }
-    .cta-secondary:hover {
-      background: #1c2420;
-      text-decoration: none;
-    }
-    .badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      margin-top: 0.75rem;
-    }
-    .badge {
-      display: inline-block;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 0.25rem 0.6rem;
-      font-size: 0.85rem;
-      color: var(--text);
-    }
-    .card {
-      border: 1px solid var(--border);
-      background: var(--surface);
-      border-radius: 10px;
-      padding: 1.25rem 1.4rem;
-      margin-bottom: 1.25rem;
-    }
-    ul {
-      margin: 0.5rem 0;
-      padding-left: 1.25rem;
-    }
-    li { margin-bottom: 0.35rem; }
-    code {
-      background: var(--bg);
-      padding: 0.15rem 0.4rem;
-      border-radius: 4px;
-      color: var(--accent);
-      font-size: 0.9em;
-    }
-    pre {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 0.9rem 1rem;
-      overflow-x: auto;
-      color: var(--accent);
-      font-size: 0.88rem;
-    }
-    footer {
-      margin-top: 2.5rem;
-      padding-top: 1rem;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.88rem;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 0.75rem;
-    }
-  </style>
+  <link rel="stylesheet" href="/style.css" />
 </head>
 <body>
   <div class="container">
@@ -360,7 +208,7 @@
             <li><strong>Desktops:</strong> KDE Plasma 6, GNOME, XFCE, Cinnamon, MATE, Sway, Hyprland, COSMIC, and others.</li>
             <li><strong>Packages:</strong> Arch, Debian/Ubuntu, Fedora, and openSUSE packages on the <a href="https://github.com/emirfaruktopal/whirl/releases/latest">releases page</a>.</li>
           </ul>
-          <p><a href="https://whirlweb.vercel.app/">whirl website and demo</a></p>
+          <p><a href="/projects/whirl/">How to convert files from your file manager</a> · <a href="https://whirlweb.vercel.app/">whirl website and demo</a></p>
         </article>
       </section>
 
@@ -378,6 +226,7 @@
             <li><strong>Exports &amp; Audio:</strong> Export matches to animated SVG, asciinema v2 <code>.cast</code>, or PGN, with procedural sound synthesis.</li>
           </ul>
           <pre>curl -fsSL https://raw.githubusercontent.com/emirfaruktopal/termate/main/install.sh | sh</pre>
+          <p><a href="/projects/termate/">How to play chess in the terminal</a></p>
         </article>
       </section>
 
@@ -393,6 +242,7 @@
             <li><strong>For Scripts:</strong> Every command can print JSON with <code>--json</code>.</li>
             <li><strong>Packages:</strong> <code>.deb</code> for Debian 12+ and Ubuntu 22.04+ (<code>amd64</code>) on the <a href="https://github.com/emirfaruktopal/syskit/releases/latest">releases page</a>.</li>
           </ul>
+          <p><a href="/projects/syskit/">How to check a Linux server with syskit</a></p>
         </article>
       </section>
 
